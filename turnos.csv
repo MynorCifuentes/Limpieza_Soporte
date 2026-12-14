@@ -1,0 +1,13 @@
+turno_id,franja,agentes_disponibles,tickets_pendientes
+T02,tarde,4 agentes,5
+T04,manana,,9
+T01, MANANA ,2,3
+T08,tarde,2.5,17
+T10,manana,3,0
+T06,noche,-2,13
+T07,,4,-3
+T02,tarde,4 agentes,5
+T03,noche,4, 8 tickets 
+T09,madrugada,2,19
+T05,TARDE ,2,desconocido
+T07,,4,-3

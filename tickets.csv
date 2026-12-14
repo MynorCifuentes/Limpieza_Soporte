@@ -1,0 +1,67 @@
+ticket_id,turno_id,canal,prioridad,espera_min,resolucion_min,sla_min,fuera_sla
+INC008,T02,telefono,media,19,40,60,0
+INC007,T02,correo,alta,"7,5",62,30,1
+INC048,T08,portal,baja,9,137,120,1
+INC012,T02,portal,baja,20,127,120,1
+INC029,T05,telefono,media,2,86,60,1
+INC039,T07,portal,baja,25,109,120,0
+INC019,T04,correo,alta,desconocido,56,30,1
+INC031,T06,correo,alta,4,39,30,1
+INC027,T05,portal,baja,12,117,120,0
+INC007,T02,correo,alta,"7,5",62,30,1
+INC049,T09,correo,alta,22,49,30,1
+INC011,T02,telefono,media,8,48,60,0
+INC001,T01,correo,alta,12 min,45,30,1
+INC023,T04,telefono,media,7,44,60,0
+INC045,T08,portal,baja,12,148,120,1
+INC043,T08,correo,alta,9,29,30,0
+INC050,T09,telefono,media,0,76,60,1
+INC044,T08,fax,media,21,64,60,1
+INC058,T10,correo,alta,22,19,30,0
+INC013,T03,correo,alta,,6,30,0
+INC003,T01,portal,baja,8,112,120,0
+INC020,T04,telefono,media,6,83,60,1
+INC054,T09,portal,baja,15,105,120,0
+INC022,T04,correo,alta,9,26,30,0
+INC034,T06,correo,alta,21,23,30,0
+INC055,T10,correo,alta,9,29,30,0
+INC001,T01,correo,alta,12 min,45,30,1
+INC004,T01,correo, ALTA ,5,19,30,0
+INC040,T07,correo,alta, 15 MIN ,23,30,0
+INC002,T01,  CORREO ,media,24,36,60,0
+INC025,T05,,alta,3,11,30,0
+INC006,T01,portal,baja,24,138,120,1
+INC052,T09,correo,alta,18,15,30,0
+INC033,T06,sin dato,baja,18,100,120,0
+INC056,T10,telefono,media,21,94,60,1
+INC015,T03,portal,Media ,23,136,120,1
+INC024,T04,portal,baja,11,143,120,1
+INC051,T09,portal,baja,21,133,120,1
+INC025,T05,,alta,3,11,30,0
+INC028,T05,correo,alta,-4,43,30,1
+INC038,T07,telefono,media,22,37,60,0
+INC047,T08,telefono,media,7,57,60,0
+INC035,T06,telefono,media,12,74,60,1
+INC036,T06,portal,baja,7,131,120,1
+INC016,T03,correo,alta,14,39,30,1
+INC009,T02, TELEFONO ,baja,2,122,120,1
+INC017,T03,telefono,media,15,49,60,0
+INC010,T02,correo,alta,3,6,30,0
+INC056,T10,telefono,media,21,94,60,1
+INC053,T09,telefono,media,8,81,60,1
+INC013,T03,correo,alta,,6,30,0
+INC032,T06,telefono,media,13,94,60,1
+INC042,T07,portal,baja,4,150,120,1
+INC060,T10,portal,baja,2,144,120,1
+INC021,T04,portal,baja,14,139,120,1
+INC046,T08,correo,urgente,12,15,30,0
+INC057,T10,portal,baja,18,139,120,1
+INC037,T07,correo,,3,50,30,1
+INC059,T10,telefono,media,25,55,60,0
+INC014,T03,telefono,media,23,47,60,0
+INC040,T07,correo,alta, 15 MIN ,23,30,0
+INC018,T03,Portal  ,baja,9,132,120,1
+INC026,T05,telefono, BAJA,4,59,60,0
+INC041,T07,telefono,media,8,89,60,1
+INC005,T01,telefono,media,4,82,60,1
+INC030,T05,portal,baja,15,141,120,1
